@@ -29,7 +29,7 @@ async function query(queryObject: string | { text: string; values: any[] }) {
     console.error(error);
     throw error;
   } finally {
-    await client.end();
+    await client?.end();
   }
 }
 
